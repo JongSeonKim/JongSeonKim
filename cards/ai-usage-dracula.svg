@@ -16,16 +16,16 @@
   <text x="38" y="37" font-size="16" font-weight="700">AI Coding Usage</text>
   <text x="808" y="37" text-anchor="end" class="muted">All time</text>
   <path d="M38 52H808 M38 207H808 M379 153H808" fill="none" stroke="#44475a"/>
-  <text x="34" y="110" class="tokens">38.85B</text>
+  <text x="34" y="110" class="tokens">41.26B</text>
   <text x="38" y="143" class="muted">Total tokens</text>
-  <text x="38" y="176" font-size="22" font-weight="650">$16,639.31</text>
+  <text x="38" y="176" font-size="22" font-weight="650">$17,102.56</text>
   <text x="808" y="181" text-anchor="end" class="muted">Aug 2026 – Dec 2026</text>
   <text x="379" y="181" class="muted">Monthly cost</text>
   <text x="38" y="198" class="muted">Total cost</text>
-  <path d="M379.0,122.6 L486.3,120.2 L593.5,107.9 L700.8,84.6 L808.0,68.0 V153 H379 Z" fill="url(#trend)"/>
-  <path d="M379.0,122.6 L486.3,120.2 L593.5,107.9 L700.8,84.6 L808.0,68.0" fill="none" stroke="#bd93f9" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M379.0,124.8 L486.3,122.6 L593.5,111.2 L700.8,89.7 L808.0,68.0 V153 H379 Z" fill="url(#trend)"/>
+  <path d="M379.0,124.8 L486.3,122.6 L593.5,111.2 L700.8,89.7 L808.0,68.0" fill="none" stroke="#bd93f9" stroke-width="2" stroke-linejoin="round"/>
   <circle cx="808" cy="68.0" r="3" fill="#bd93f9"/>
   <text x="38" y="231" font-size="14" font-weight="650">Cost share by tool</text>
-  <g clip-path="url(#tool-bar)"><rect x="38.000" y="243" width="571.214" height="7" fill="#ff79c6"/><rect x="612.214" y="243" width="163.068" height="7" fill="#8be9fd"/><rect x="778.282" y="243" width="29.718" height="7" fill="#ffb86c"/></g>
-  <text x="38" y="275" font-size="14">Claude Code <tspan fill="#ff79c6" font-weight="650">74.8%</tspan></text><text x="232" y="275" font-size="14">Codex <tspan fill="#8be9fd" font-weight="650">21.3%</tspan></text><text x="426" y="275" font-size="14">Antigravity <tspan fill="#ffb86c" font-weight="650">3.9%</tspan></text>
+  <g clip-path="url(#tool-bar)"><rect x="38.000" y="243" width="558.875" height="7" fill="#ff79c6"/><rect x="599.875" y="243" width="170.656" height="7" fill="#8be9fd"/><rect x="773.531" y="243" width="30.474" height="7" fill="#ffb86c"/><rect x="807.005" y="243" width="0.995" height="7" fill="#50fa7b"/></g>
+  <text x="38" y="275" font-size="14">Claude Code <tspan fill="#ff79c6" font-weight="650">73.4%</tspan></text><text x="232" y="275" font-size="14">Codex <tspan fill="#8be9fd" font-weight="650">22.4%</tspan></text><text x="426" y="275" font-size="14">Antigravity <tspan fill="#ffb86c" font-weight="650">4%</tspan></text><text x="620" y="275" font-size="14">Other <tspan fill="#50fa7b" font-weight="650">0.1%</tspan></text>
 </svg>
